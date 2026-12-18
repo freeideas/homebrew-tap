@@ -1,28 +1,28 @@
 class Endlessmind < Formula
   desc "Run and host Endless Mind games"
   homepage "https://endlessmind.com/"
-  version "0.1.4"
+  version "0.1.5"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.4/endlessmind-0.1.4-macos-arm64.tar.gz"
-      sha256 "b95693752172be619c216cb54048904ece40b8fd1d052a82cf4a48357c0c3bc5"
+      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.5/endlessmind-0.1.5-macos-arm64.tar.gz"
+      sha256 "1508da1b87ca917f66adc65ab5101b2032a1eb78482665306abda6e5695a4328"
     end
     on_intel do
-      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.4/endlessmind-0.1.4-macos-x64.tar.gz"
-      sha256 "065d2aeec008ef168ddfa7dad7838f5bca0eace40cfe068762b81490ae7adc61"
+      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.5/endlessmind-0.1.5-macos-x64.tar.gz"
+      sha256 "4b697f7da77475c44c33bb316c565b0416b6bb2d05bffd6abf91eaeda7593c52"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.4/endlessmind-0.1.4-linux-arm64.tar.gz"
-      sha256 "20e88946e48d080b3344708e98c3484449c35930f6a834245bfe8c0e90c46dfb"
+      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.5/endlessmind-0.1.5-linux-arm64.tar.gz"
+      sha256 "38c883b498eda0f888d222586588cfa13618205e947b8351c709a07a3f30c68b"
     end
     on_intel do
-      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.4/endlessmind-0.1.4-linux-x64.tar.gz"
-      sha256 "a3f792ee4f8d719a1e5afd3f75d15f3869a97ab6b491f24aa63374dafc786869"
+      url "https://github.com/freeideas/EndlessMind/releases/download/v0.1.5/endlessmind-0.1.5-linux-x64.tar.gz"
+      sha256 "98d3a330461a1ef1afb74a81ce0c97665782074f4bb23fa4de941540be8c3e7e"
     end
   end
 
